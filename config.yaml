@@ -1,0 +1,16 @@
+server:
+  port: 8081
+  host: "0.0.0.0"
+
+reindexer:
+  dsn: "cproto://127.0.0.1:6534"
+  database: "reindexer_service"
+  username: ""
+  password: ""
+
+cache:
+  ttl_minutes: 15
+
+pagination:
+  default_limit: 10
+  max_limit: 100
